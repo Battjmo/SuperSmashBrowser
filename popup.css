@@ -84,3 +84,9 @@ Button:hover {
   margin-left: 15px;
   max-width: 150px;
 }
+
+#error{
+    color:#fe1a29;
+    margin-top:8px;
+    text-align:center
+}

@@ -1,46 +1,30 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
   <head>
-    <meta charset="utf-8">
-    <title></title>
+    <meta charset="utf-8" />
+    <title>Super Smash Browser</title>
+    <link rel="stylesheet" href="./popup.css" />
   </head>
   <body class="popup">
-    <link rel="stylesheet" href="./popup.css">
-    <div class="intro">
-      Super Smash Browser
-    </div>
+    <div class="intro">Super Smash Browser</div>
     <div class="buttons">
       <div class="zappers">
-        <div class="description">
-          Fade entire screen to background:
-        </div>
-        <button class = "destroyButton1" id="ZapEverything">Fade Out</button>
+        <div class="description">Fade entire screen to background:</div>
+        <button class="destroyButton1" id="ZapEverything">Fade Out</button>
       </div>
 
       <div class="zappers">
-        <div class="description">
-          Select which element to vanish:
-        </div>
-        <button class = "destroyButton2" id="ZapElement">Magic Wand</button>
+        <div class="description">Select which element to vanish:</div>
+        <button class="destroyButton2" id="ZapElement">Magic Wand</button>
       </div>
-      
-    <div class="zappersLast">
-      <div class="description">
-        Select which element to smash:
+
+      <div class="zappersLast">
+        <div class="description">Select which element to smash:</div>
+        <button class="destroyButton3" id="SmashElement">Hammer Time</button>
       </div>
-      <button class = "destroyButton3" id="SmashElement">Hammer Time</button>
+
+      <div id="error" hidden>Browsers don't allow smashing this page. Try a regular website!</div>
     </div>
-
-
-
-      <!-- <div class="zappers">
-        <div class="description">
-          Select which element to vanish:
-        </div>
-        <button class = "destroyButton4" id="ZapElement">Magic Wand</button>
-      </div> -->
-
-      <script src='popup.js'></script>
-  </div>
+    <script src="popup.js"></script>
   </body>
 </html>

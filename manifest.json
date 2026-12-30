@@ -1,18 +1,25 @@
 {
   "name": "SuperSmashBrowser",
-  "version": "1.0.0",
-  "description": "Take our your anger on your browser!",
+  "version": "1.1.0",
+  "description": "Take out your anger on your browser!",
   "web_accessible_resources": [
     {
-      "resources": ["images/*"],
-      "matches": ["*://*/*"]
+      "resources": [
+        "images/*"
+      ],
+      "matches": [
+        "*://*/*"
+      ]
     }
   ],
   "manifest_version": 3,
   "action": {
     "default_popup": "popup.html"
   },
-  "permissions": ["activeTab", "scripting"],
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
   "icons": {
     "16": "./images/logo16.png",
     "48": "./images/logo48.png",
@@ -20,16 +27,17 @@
   },
   "content_scripts": [
     {
-      "matches": ["*://*/*"],
+      "matches": [
+        "*://*/*"
+      ],
       "js": [
-        "content_script.js",
-        "./js/vanish_everything.js",
-        "./js/vanish.js",
-        "./js/hammer.js"
-      ]
+        "js/overlay.js",
+        "js/vanish_everything.js",
+        "js/vanish.js",
+        "js/hammer.js",
+        "content_script.js"
+      ],
+      "all_frames": false
     }
-  ],
-  "background": {
-    "service_worker": "js/background.js"
-  }
+  ]
 }
