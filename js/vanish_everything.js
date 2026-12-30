@@ -1,18 +1,10 @@
-class VanishEverything {
-  constructor() {
-    this.body = document.body;
-    this.els = [];
-    this.disappear = this.disappear.bind(this);
-  }
-
-
-  disappear() {
-    this.body.style.transition = 'all 1s';
-    this.body.style.opacity = '0';
-    setTimeout( () => {this.body.style.display = "none";}, 2000);
-  }
-
-  run() {
-    this.disappear();
-  }
-}
+// Fade the whole page out.
+(function () {
+  const { ssb } = globalThis;
+  ssb.vanishEverything = function () {
+    ssb.stop();
+    const body = document.body;
+    ssb.setStyles(body, { transition: "opacity 1s", opacity: "0" });
+    setTimeout(() => ssb.setStyles(body, { display: "none" }), 1100);
+  };
+})();
